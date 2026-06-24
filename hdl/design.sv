@@ -1,0 +1,12 @@
+// Code your design here
+`include "accum_processor_top.sv"
+`include "alu.sv"
+`include "accum_reg.sv"
+`include "decoder.sv"
+`include "inst_mem.sv"
+`include "pc_if.sv"
+`include "data_mem.sv"
+`include "branch_logic.sv"
+//`include "Top_level0.sv"
+`include "data_mem1.sv"
+`include "flt2fix0.sv"
